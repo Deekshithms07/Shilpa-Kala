@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-land-hdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-land-hdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-port-xxxhdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-port-xxxhdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-land-xhdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-land-xhdpi\\splash.png"
+    },
+    {
+        "merged": "com.shilpakala.app-merged_res-65:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.shilpakala.app-main-67:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-land-mdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-land-mdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-port-mdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-port-mdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-mdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-hdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-land-xxhdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-land-xxhdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xxxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xxhdpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-port-hdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-port-hdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-port-xxhdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-port-xxhdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-land-xxxhdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-land-xxxhdpi\\splash.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-merged_res-65:\\drawable-port-xhdpi_splash.png.flat",
+        "source": "C:\\Users\\SARTHAK JAIN\\.gradle\\daemon\\8.5\\com.shilpakala.app-main-67:\\drawable-port-xhdpi\\splash.png"
+    }
+]
